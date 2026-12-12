@@ -1,0 +1,13 @@
+{
+  "nombre": "Café Montaña",
+  "descripcion": "Cafetería de especialidad en Bogotá. Vendemos café colombiano de origen, bebidas frías, postres y desayunos.",
+  "horario": {
+    "lunes": { "abre": "07:00", "cierra": "19:00" },
+    "martes": { "abre": "07:00", "cierra": "19:00" },
+    "miercoles": { "abre": "07:00", "cierra": "19:00" },
+    "jueves": { "abre": "07:00", "cierra": "19:00" },
+    "viernes": { "abre": "07:00", "cierra": "19:00" },
+    "sabado": { "abre": "08:00", "cierra": "14:00" },
+    "domingo": null
+  }
+}

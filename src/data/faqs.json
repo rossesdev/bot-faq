@@ -1,0 +1,38 @@
+[
+  {
+    "id": "horarios",
+    "titulo": "🕒 Horarios",
+    "palabrasClave": ["hora", "horario", "abren", "cierran", "abierto"],
+    "respuesta": "Abrimos de lunes a viernes de 7:00 a 19:00, y sábados de 8:00 a 14:00. Domingos y festivos cerramos."
+  },
+  {
+    "id": "ubicacion",
+    "titulo": "📍 Ubicación",
+    "palabrasClave": ["donde", "dirección", "ubicación", "queda", "llegar"],
+    "respuesta": "Estamos en la Calle 85 #12-34, Bogotá, a dos cuadras del Parque de la 93."
+  },
+  {
+    "id": "pagos",
+    "titulo": "💳 Medios de pago",
+    "palabrasClave": ["pago", "pagar", "tarjeta", "efectivo", "nequi"],
+    "respuesta": "Aceptamos efectivo, tarjetas débito y crédito, Nequi y Daviplata."
+  },
+  {
+    "id": "domicilios",
+    "titulo": "🛵 Domicilios",
+    "palabrasClave": ["domicilio", "envío", "enviar", "rappi", "llevan"],
+    "respuesta": "Hacemos domicilios en un radio de 3 km por $5.000, o puedes pedirnos por Rappi."
+  },
+  {
+    "id": "menu",
+    "titulo": "☕ Menú y precios",
+    "palabrasClave": ["menú", "carta", "precio", "cuesta", "vale"],
+    "respuesta": "Café americano $6.000, capuchino $9.000, latte $10.000, cold brew $11.000, croissant $7.000 y desayuno completo $22.000."
+  },
+  {
+    "id": "parqueadero",
+    "titulo": "🚗 Parqueadero",
+    "palabrasClave": ["parqueadero", "parquear", "carro", "estacionar"],
+    "respuesta": "No tenemos parqueadero propio, pero hay uno público a media cuadra."
+  }
+]
